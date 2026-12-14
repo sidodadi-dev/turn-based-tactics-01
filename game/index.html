@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEWARDENS — Lanterns Against the Living Fog</title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p id="fallback">TIDEWARDENS — a turn-based tactics game: 10 warden classes, 30 combining
+  abilities, 12 fog creatures and 3 bosses across 6 chapters and 10 terrains, on a map the
+  tide rewrites every three rounds. If the canvas is blank, enable JavaScript.</p>
+</main>
+<script type="module">
+import { boot } from './src/game-controller.js';
+boot(document.getElementById('game'));
+document.getElementById('fallback').style.display = 'none';
+</script>
+</body>
+</html>
